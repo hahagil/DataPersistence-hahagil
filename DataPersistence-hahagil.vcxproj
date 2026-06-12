@@ -80,11 +80,6 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Repositories\SampleRepository.cpp" />
     <ClCompile Include="Repositories\OrderRepository.cpp" />
-    <ClCompile Include="Controllers\SampleController.cpp" />
-    <ClCompile Include="Controllers\OrderController.cpp" />
-    <ClCompile Include="Views\MainMenuView.cpp" />
-    <ClCompile Include="Views\SampleView.cpp" />
-    <ClCompile Include="Views\OrderView.cpp" />
   </ItemGroup>
 
   <ItemGroup>
@@ -95,11 +90,6 @@
     <ClInclude Include="Repositories\JsonUtil.h" />
     <ClInclude Include="Repositories\SampleRepository.h" />
     <ClInclude Include="Repositories\OrderRepository.h" />
-    <ClInclude Include="Controllers\SampleController.h" />
-    <ClInclude Include="Controllers\OrderController.h" />
-    <ClInclude Include="Views\MainMenuView.h" />
-    <ClInclude Include="Views\SampleView.h" />
-    <ClInclude Include="Views\OrderView.h" />
   </ItemGroup>
 
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
